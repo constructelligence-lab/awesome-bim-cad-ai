@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use or adapt this work, please cite it as below.
+type: software
+title: "Awesome BIM, CAD and AI"
+abstract: "A curated, machine-verified list of open-source tools for BIM, architecture and engineering: IFC and openBIM, Blender, CAD and code-CAD, computational design, simulation, reality capture, and AI for CAD and buildings, with an honest caveat per entry."
+authors:
+  - name: Constructelligence
+    website: https://constructelligence.co
+repository-code: https://github.com/constructelligence-lab/awesome-bim-cad-ai
+url: https://constructelligence.co
+license: CC-BY-4.0
+date-released: 2026-12-08
+keywords:
+  - "BIM"
+  - "IFC"
+  - "openBIM"
+  - "Blender"
+  - "CAD"
+  - "AEC"
+  - "architecture"
+  - "AI"
+  - "MCP"
+  - "curated list"
